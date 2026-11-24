@@ -1,3 +1,5 @@
+@import "https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap";
+
 body {
   font-family: 'Arimo', sans-serif;
 }
@@ -27,6 +29,36 @@ nav ul li a {
 nav ul li a:hover {
   background-color: #111111;
 }
-table, th, td {
-  border:1px solid black;
-}   
+
+.food-lists {
+  display: flex;
+  gap: 50px;
+}
+
+table {
+  table-layout: fixed;
+  width: 90%;
+  border-collapse: collapse;
+  border: 3px solid purple; 
+}
+
+thead th {
+  line-height: 1.5;
+}
+
+
+thead th:nth-child(1) {
+  width: 30%;
+}
+
+thead th:nth-child(2) {
+  width: 20%;
+}
+
+thead th:nth-child(3) {
+  width: 15%;
+}
+
+thead th:nth-child(4) {
+  width: 35%;
+}

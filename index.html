@@ -15,8 +15,8 @@
       <h1>Babcock Cafeteria</h1>
       <nav>
         <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">About</a></li>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
           <li><a href="#food_menu">Food Menu</a></li>
           <li><a href="#special_order">Contact</a></li>
         </ul>
@@ -25,28 +25,38 @@
     <p>The babcok cafeteria is bla bla bla</p>
     <br />
 
-    <h2>Food list</h2>
+    <h2 id="about">Food list</h2>
+    <div class="food-lists">
     <ol>
       <li>Rice</li>
       <li>Beans</li>
       <li>Spaghetti</li>
     </ol>
     <ul>
-      <li></li>
+      <li>Bread</li>
+      <li>Yam</li>
+      <li>Potatoes</li>
     </ul>
+    </div>
 
     <section></section>
 
     <section id="food_menu">
       <h2>Current Food Menu</h2>
       <table style="width: 100%">
+        <caption>
+          Babcock university cafeteria lunch table
+        </caption>
+        <thead>
+            <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Main Menu</th>
+                <th scope="col">Special Diet</th>
+            </tr>
+        </thead>
+        <tbody>
         <tr>
-          <th>Day</th>
-          <th>Main Menu</th>
-          <th>Special Diet</th>
-        </tr>
-        <tr>
-          <td>Sunday</td>
+          <th scope="row">Sunday</th>
           <td>
             Porridge Beans/Plain Beans/Jollof Spaghetti, White Bread With Stew/
             Garri/Sugar/Wheat Bread /Fried Plantain
@@ -57,7 +67,7 @@
           </td>
         </tr>
         <tr>
-          <td>Monday</td>
+          <th scope="row">Monday</th>
 
           <td>White Rice /Gbadun Rice/ Fried Rice With Stew, Moi Moi, Tofu</td>
           <td>
@@ -66,7 +76,7 @@
           </td>
         </tr>
         <tr>
-          <td>Tuesday</td>
+          <th scope="row">Tuesday</th>
           <td>
             Poundo Yam/Eba/Amala/Semo/Oat Meal With Bitter Leaf/Melon/Mixed
             Okro/Ewedu/Efo Riro/Ukazi Soup With Tofu Sauce
@@ -77,10 +87,10 @@
           </td>
         </tr>
         <tr>
-          <td>Wednesday</td>
+          <th scope="row">Wednesday</th>
           <td>
-            Eba/Semovita/Amala/Oat Meal/ Poundo Yam with Melon/Ogbono/
-            Ewedu/Mixed Okro/Ukazi
+            Porridge Beans/Plain Beans/ Jollof Spaghetti/Garri/Wheat Bread/White
+            Bread/Fried Plantain /Fresh Corn
           </td>
           <td>
             Porridge Beans/Plain Beans/ Brown Rice With Boiled Unripe Plantain/
@@ -88,10 +98,10 @@
           </td>
         </tr>
         <tr>
-          <td>Thursay</td>
+          <th scope="row">Thursday</th>
           <td>
-            Porridge Beans/Plain Beans, Jollof Spaghetti, With Stew/Garri/Wheat
-            Bread/Fried Plantain
+            Eba/Semovita/Amala/Oat Meal/ Poundo Yam with Melon/Ogbono/
+            Ewedu/Mixed Okro/Ukazi
           </td>
           <td>
             Plantain Flour/Oat Meal Basmati Rice With Vegetable Soup (Efo Riro,
@@ -99,19 +109,29 @@
           </td>
         </tr>
         <tr>
-          <td>Friday</td>
+          <th scope="row">Friday</th>
           <td>
             Porridge Beans/Plain Beans, Jollof Spaghetti, With Stew/Garri/Wheat
             Bread/Fried Plantain
           </td>
+          <td>
+            Porridge Beans/Plain Beans/Brown Rice With Boiled Unripe Plantain/
+            Wheat Bread, & Tofu in stew
+          </td>
         </tr>
         <tr>
-          <td>Saturday</td>
+          <th scope="row">Saturday</th>
           <td>
             Jollof Rice/White Rice With Gbadun Stew/Red Stew, Tofu Sauce/ Cake/
             Zobo Drink
           </td>
+          <td>
+            Jollof Rice/Basmatic Rice Tofu in stew, with mixed vegetable sauce.
+            Mixed Tigernut Drink/Zobo
+          </td>
         </tr>
+                </tbody>
+
       </table>
     </section>
     <section id="special_order">
