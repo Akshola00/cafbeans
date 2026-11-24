@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css" />
     <title>Babcock cafeteria</title>
   </head>
   <body>
@@ -35,7 +35,7 @@
 
     <section id="food_menu">
       <h2>Current Food Menu</h2>
-      <table>
+      <table style="width: 100%">
         <tr>
           <th>Day</th>
           <th>Main Menu</th>
@@ -110,6 +110,31 @@
           </td>
         </tr>
       </table>
+    </section>
+    <section id="special_order">
+      <h2>
+        Do you have a special request, order or request fill in the details here
+      </h2>
+      <form action="#">
+        <label for="fname">First name:</label>
+        <input type="text" id="fname" name="fname" /><br>
+        <label for="lname">Last name:</label>
+        <input type="text" id="lname" name="lname" /><br>
+        <label for="matricno">Matric Number:</label>
+        <input type="text" id="lname" name="lname" /><br>
+
+
+        <label for="cars">:</label>
+        <select id="year" name="matricyear">
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">Fiat</option>
+        <option value="24">Audi</option>
+        <option value="25">Audi</option>
+        <option value="26">Audi</option>
+        </select>
+
+      </form>
     </section>
   </body>
 </html>
