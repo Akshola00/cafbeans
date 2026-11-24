@@ -4,7 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="styles.css" />
-    <title>Babcock cafeteria</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Babcock Cafeteria</title>
   </head>
   <body>
     <header>
@@ -13,8 +17,8 @@
         <ul>
           <li><a href="#">Home</a></li>
           <li><a href="#">About</a></li>
-          <li><a href="#">Food Menu</a></li>
-          <li><a href="#a">Con</a></li>
+          <li><a href="#food_menu">Food Menu</a></li>
+          <li><a href="#special_order">Contact</a></li>
         </ul>
       </nav>
     </header>
@@ -100,7 +104,6 @@
             Porridge Beans/Plain Beans, Jollof Spaghetti, With Stew/Garri/Wheat
             Bread/Fried Plantain
           </td>
-          td
         </tr>
         <tr>
           <td>Saturday</td>
@@ -116,24 +119,124 @@
         Do you have a special request, order or request fill in the details here
       </h2>
       <form action="#">
-        <label for="fname">First name:</label>
-        <input type="text" id="fname" name="fname" /><br>
-        <label for="lname">Last name:</label>
-        <input type="text" id="lname" name="lname" /><br>
-        <label for="matricno">Matric Number:</label>
-        <input type="text" id="lname" name="lname" /><br>
+        <fieldset>
+          <legend>Special Request:</legend>
+          <div>
+            <label for="lname">Last name:</label>
+            <input type="text" id="lname" name="lname" /><br />
+          </div>
 
+          <div>
+            <label for="fname">First name:</label>
+            <input type="text" id="fname" name="fname" /><br />
+          </div>
 
-        <label for="cars">:</label>
-        <select id="year" name="matricyear">
-        <option value="21">21</option>
-        <option value="22">22</option>
-        <option value="23">Fiat</option>
-        <option value="24">Audi</option>
-        <option value="25">Audi</option>
-        <option value="26">Audi</option>
-        </select>
+          <div>
+            <label for="fname">Other names</label>
+            <input type="text" id="othername" name="othername" /><br />
+          </div>
 
+          <div>
+            <label for="cars">Matric Number</label>
+            <select id="year" name="matricyear">
+              <option value="21">21</option>
+              <option value="22">22</option>
+              <option value="23">23</option>
+              <option value="24">24</option>
+              <option value="25">25</option>
+              <option value="26">26</option>
+            </select>
+            <input type="number" name="matricnumber" id="matricnumber" />
+          </div>
+
+          <div>
+            <p>Schools</p>
+            <input
+              type="radio"
+              id="computing"
+              name="school"
+              value="computing"
+            />
+            <label for="computing">School Of Computing</label><br />
+
+            <input type="radio" id="sat" name="school" value="sat" />
+            <label for="css">School of Science and Technology</label><br />
+
+            <input
+              type="radio"
+              id="engineering"
+              name="school"
+              value="engineering"
+            />
+            <label for="engineering">School of Engineering</label><br />
+
+            <input type="radio" id="medecine" name="school" value="medecine" />
+            <label for="medecine">Ben Carson School of Medical Sciences</label
+            ><br />
+
+            <input type="radio" id="vass" name="school" value="vass" />
+            <label for="vass">Veronica Adeleke School of Social Sciences</label>
+          </div>
+          <br />
+          <div>
+            <label for="expecteddate">Expected Date:</label>
+            <input type="date" name="expecteddate" id="expecteddate" />
+          </div>
+
+          <div>
+            <label for="requesttitle">Request Title</label>
+            <input type="text" id="requesttitle" name="requesttitle" />
+            <div>
+              <input
+                placeholder="Type of Food Request"
+                list="foodreq"
+                name="foodreq"
+              />
+              <datalist id="foodreq">
+                <option value="Soup"></option>
+                <option value="Protein"></option>
+                <option value="Fruits"></option>
+                <option value="Main Dish"></option>
+              </datalist>
+            </div>
+          </div>
+
+          <div>
+            <label for="requestdetails">Describe your request here</label>
+            <textarea name="requestdetails" id="requestdetails"></textarea>
+            <br />
+          </div>
+
+          <fieldset>
+            <legend>Extra Information</legend>
+
+            <div>
+              <input
+                type="checkbox"
+                id="studentcheck"
+                name="studentcheck"
+                value="StudentStatus"
+              />
+              <label for="studentcheck">
+                I am currently a student of Babcock university</label
+              ><br />
+            </div>
+
+            <div>
+              <input
+                type="checkbox"
+                id="population"
+                name="population"
+                value="PopulationSatus"
+              />
+              <label for="population"
+                >We are more than one that has this issue</label
+              ><br />
+            </div>
+          </fieldset>
+
+          <button type="submit">Submit Request</button>
+        </fieldset>
       </form>
     </section>
   </body>
