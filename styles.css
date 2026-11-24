@@ -43,22 +43,59 @@ table {
 }
 
 thead th {
-  line-height: 1.5;
+  line-height: 2.5;
 }
 
 
 thead th:nth-child(1) {
-  width: 30%;
+  width: 10%;
 }
 
 thead th:nth-child(2) {
-  width: 20%;
+  width: 45%;
 }
 
 thead th:nth-child(3) {
-  width: 15%;
+  width: 45%;
 }
 
-thead th:nth-child(4) {
-  width: 35%;
+th,
+td {
+  padding: 20px;
+}
+
+thead th,
+tfoot th {
+  font-family: "Rock Salt", cursive;
+}
+
+
+caption {
+  font-family: "Rock Salt", cursive;
+  padding: 20px;
+  font-style: italic;
+  caption-side: bottom;
+  color: #666666;
+  text-align: right;
+  letter-spacing: 1px;
+}
+
+th {
+  letter-spacing: 2px;
+}
+
+td {
+  letter-spacing: 1px;
+}
+
+tbody td {
+  text-align: center;
+}
+
+tfoot th {
+  text-align: right;
+}
+
+tbody tr th {
+    text-align: left;
 }
