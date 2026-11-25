@@ -1,27 +1,22 @@
-@import "https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap";
-
 body {
-  font-family: 'Arimo', sans-serif;
+  font-family: "Arimo", sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  color: #222222;
 }
 
 nav ul {
   list-style-type: none;
   margin: 0;
   padding: 0;
-
-  overflow: hidden;
+  display: flex;
   background-color: #333333;
-}
-
-nav ul li {
-  float: left;
-  margin: auto;
 }
 
 nav ul li a {
   display: block;
   color: white;
-  text-align: center;
   padding: 14px 16px;
   text-decoration: none;
 }
@@ -36,66 +31,84 @@ nav ul li a:hover {
 }
 
 table {
+  width: 100%;
   table-layout: fixed;
-  width: 90%;
   border-collapse: collapse;
-  border: 3px solid purple; 
-}
-
-thead th {
-  line-height: 2.5;
-}
-
-
-thead th:nth-child(1) {
-  width: 10%;
-}
-
-thead th:nth-child(2) {
-  width: 45%;
-}
-
-thead th:nth-child(3) {
-  width: 45%;
+  border: 2px solid #1e40af;
 }
 
 th,
 td {
-  padding: 20px;
+  padding: 12px 16px;
+  border: 1px solid #bfdbfe;
 }
 
-thead th,
-tfoot th {
-  font-family: "Rock Salt", cursive;
+thead th {
+  background-color: #1e40af;
+  color: white;
 }
 
+thead th:nth-child(1) {
+  width: 15%;
+}
+
+tbody th {
+  text-align: left;
+  color: #1e40af;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #eff6ff;
+}
 
 caption {
-  font-family: "Rock Salt", cursive;
-  padding: 20px;
-  font-style: italic;
   caption-side: bottom;
+  padding: 10px;
+  font-style: italic;
   color: #666666;
   text-align: right;
-  letter-spacing: 1px;
 }
 
-th {
-  letter-spacing: 2px;
+fieldset {
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
 }
 
-td {
-  letter-spacing: 1px;
+legend {
+  font-weight: bold;
+  color: #1e40af;
+  padding: 0 8px;
 }
 
-tbody td {
-  text-align: center;
+form div {
+  margin-bottom: 12px;
 }
 
-tfoot th {
-  text-align: right;
+input,
+select,
+textarea {
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-family: inherit;
 }
 
-tbody tr th {
-    text-align: left;
+textarea {
+  display: block;
+  margin-top: 6px;
+}
+
+button {
+  background-color: #1e40af;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1e3a8a;
 }
