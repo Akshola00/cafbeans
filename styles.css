@@ -72,6 +72,7 @@ thead th {
 
 thead th:nth-child(1) {
   width: 15%;
+  text-align: left;
 }
 
 tbody th {
@@ -81,6 +82,15 @@ tbody th {
 
 tbody tr:nth-child(even) {
   background-color: #eff6ff;
+}
+
+#grpA thead th.sn {
+  width: 5%; 
+  text-align: center;
+}
+
+#grpA tbody td:first-child {
+  text-align: center;
 }
 
 caption {
